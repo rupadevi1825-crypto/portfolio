@@ -1,0 +1,1 @@
+Optional: put thumbnail images (JPG/PNG) here (e.g. my-video-1.jpg). See README.txt.
